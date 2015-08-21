@@ -8,4 +8,6 @@ You can start using [Solidity in your browser](https://chriseth.github.io/browse
 
 Also check out more documentations for [Solidity ABI](https://github.com/ethereum/wiki/wiki/Solidity,-Docs-and-ABI) and a Crowdfunding [example contract](https://github.com/chriseth/cpp-ethereum/wiki/Crowdfunding-example-contract-in-Solidity) written in Solidity.
 
+You can find the changelog [here](https://github.com/ethereum/wiki/wiki/Solidity-Changelog).
+
 Solidity is still under development. So please do not hesitate and open an [issue in github](https://github.com/ethereum/solidity/issues) if you encounter anything strange.
